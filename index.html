@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <form id="registerForm">
+      <h2>Create Account</h2>
+
+      <div class="input-group">
+        <input type="text" id="fullname" required />
+        <label for="fullname">Full Name</label>
+        <span class="error" id="nameError"></span>
+      </div>
+
+      <div class="input-group">
+        <input type="email" id="email" required />
+        <label for="email">Email</label>
+        <span class="error" id="emailError"></span>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="password" required />
+        <label for="password">Password</label>
+        <span class="toggle-password" onclick="togglePassword()">👁️</span>
+        <div id="strengthBar"></div>
+        <span class="error" id="passwordError"></span>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="confirmPassword" required />
+        <label for="confirmPassword">Confirm Password</label>
+        <span class="error" id="confirmError"></span>
+      </div>
+
+      <button type="submit">Register</button>
+      <p class="message" id="formMessage"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
